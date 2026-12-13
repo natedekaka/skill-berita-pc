@@ -52,8 +52,8 @@ Prasyarat: tidak ada dependensi runtime khusus. Riset web memakai tools yang ter
 
 ```bash
 # 1. Ambil repo
-git clone https://github.com/natedekaka/berita-pc.git
-cd berita-pc
+git clone https://github.com/natedekaka/skill-berita-pc.git
+cd skill-berita-pc
 
 # 2. Pasang (symlink ke direktori skill agent)
 ./install.sh           # ke ~/.agents/skills/ (OpenCode dkk.)
