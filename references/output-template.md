@@ -269,7 +269,9 @@ Struktur baku:
   preview resmi (bukan screenshot mesin penulis) di caption dan metadata,
   bila memang bukan tangkapan asli penulis.
 - Di akhir berkas, blok komentar HTML `PAKET METADATA BLOGGER` berisi:
-  judul SEO, slug/permalink, meta description, label, daftar gambar
+  judul SEO, slug/permalink, deskripsi penelusuran/meta description
+  (**< 150 karakter**, dihitung dan dicantumkan jumlahnya), label,
+  daftar gambar
   (file lokal → posisi → alt → kredit → status), dan claim ledger ringkas.
   Blok ini tidak ikut tampil sebagai isi dan tidak ikut ditempel mentah.
 

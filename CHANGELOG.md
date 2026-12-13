@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 2026-12-13
+
+- Deskripsi penelusuran Blogger (`seo_description`/meta description)
+  kini wajib **< 150 karakter** dan dihitung sebelum serah terima
+  (target aman 130–149). Aturan ditambahkan di `SKILL.md` bagian judul/
+  SEO, `references/style-guide.md`, dan spesifikasi metadata paket
+  Blogger di `references/output-template.md`.
+
 ## 0.2.0 — 2026-12-13
 
 - Setiap artikel berkas `.md` kini wajib disertai **paket Blogger**:

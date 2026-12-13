@@ -3,7 +3,7 @@
 **Tulis berita, artikel, materi pengetahuan, tutorial, dan review teknologi PC dengan agent AI — tepat versi, tepat spek, bergambar resmi, dan lengkap dengan paket Blogger siap paste. Aman: berhenti di draft, publish tetap olehmu.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-blue.svg)](CHANGELOG.md)
+[![Version: 0.2.1](https://img.shields.io/badge/version-0.2.1-blue.svg)](CHANGELOG.md)
 [![Skill format](https://img.shields.io/badge/format-SKILL.md-purple.svg)](#struktur-repo)
 
 ---

@@ -65,6 +65,10 @@
 - Dilarang clickbait numerik palsu (“7 trik rahasia”) bila isi tidak
   menyajikan tujuh trik yang benar-benar terverifikasi/didasarkan sumber.
 - `seo_description`: ringkas, akurat, tanpa kata yang lebih kuat dari isi.
+  Untuk deskripsi penelusuran Blogger wajib **< 150 karakter** (target
+  aman 130–149): hitung karakter sebenarnya sebelum serah terima, dan
+  bila lebih pendekkan daftar spek/frasanya tanpa menghapus penanda
+  keakuratan seperti “hingga”, “mulai”, atau atribusi vendor.
 - Slug kebab-case dari topik nyata; hindari kata pengisi.
 
 ## Atribusi

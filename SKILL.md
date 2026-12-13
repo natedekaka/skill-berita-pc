@@ -6,7 +6,7 @@ description: >
   review/perbandingan netral, dan fact-check rumor khusus PC dan laptop:
   hardware dan komponen, sistem operasi (Windows, Linux, macOS, ChromeOS),
   aplikasi/software desktop, driver, keamanan dasar, serta game PC
-  (Steam, Epic, GOG) — versi 0.2.0 (2026-12-13).
+  (Steam, Epic, GOG) — versi 0.2.1 (2026-12-13).
   Terapkan Fast-Accuracy teknologi: sumber primer vendor/resmi dan changelog,
   claim ledger versi/spek/harga/kompatibilitas, konteks benchmark/FPS,
   tanggal dan wilayah harga, status resmi-vs-rumor.
@@ -273,6 +273,12 @@ Template lengkap: `references/output-template.md`.
   clickbait (“gila”, “terbaik sejagat”, “auto kencang”) dan tanpa menyembunyikan
   kata “rumor/dilaporkan/menurut vendor”.
 - `seo_title`/`seo_description` tidak boleh lebih kuat dari isi.
+- **Deskripsi penelusuran Blogger wajib < 150 karakter.** `seo_description`
+  yang diserahkan untuk kolom meta/deskripsi penelusuran Blogger harus
+  dihitung karakter sebenarnya sebelum serah terima (target aman
+  130–149 karakter). Bila melebihi, pendekkan daftar spek atau frasa
+  pengantarnya — jangan memotong kata penanda keakuratan seperti
+  “hingga”, “mulai”, “menurut Dell”, atau tanggal/wilayah harga.
 - `slug`: lowercase kebab-case dari topik nyata.
 - Keywords dari isi nyata saja; pisahkan dari tag klasifikasi.
 - Jangan mengarang FAQ/schema (HowTo, Review, Product) yang tidak didukung isi.
